@@ -186,6 +186,7 @@
 <script>
   const SUPABASE_URL = "https://zcgskadwzvoufmrpdxru.supabase.co";
   const SUPABASE_KEY = "sb_publishable_4xV_Vy3yMfqMozSrFjJ_fw_OZLYTaSl";
+  const WEB3FORMS_KEY = "2340eb11-d900-48ea-831e-a03117f50b18";
 
   const form = document.getElementById("inquiryForm");
   const btn = document.getElementById("submitBtn");
@@ -211,8 +212,9 @@
 
     btn.disabled = true;
     btn.textContent = "보내는 중...";
+    const company = val("company");
     try {
-      const res = await fetch(SUPABASE_URL + "/rest/v1/inquiries", {
+      const saveToDb = fetch(SUPABASE_URL + "/rest/v1/inquiries", {
         method: "POST",
         headers: {
           "apikey": SUPABASE_KEY,
@@ -221,14 +223,31 @@
         },
         body: JSON.stringify({
           name,
-          company: val("company") || null,
+          company: company || null,
           phone: phone || null,
           email: email || null,
           message,
           consent: true
         })
-      });
-      if (!res.ok) throw new Error(res.status);
+      }).then(r => { if (!r.ok) throw new Error(r.status); });
+
+      const sendEmail = fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify({
+          access_key: WEB3FORMS_KEY,
+          subject: "[Brenn] 새 문의 - " + name + (company ? " (" + company + ")" : ""),
+          from_name: "Brenn 사이트",
+          "이름": name,
+          "회사명": company || "-",
+          "연락처": phone || "-",
+          "이메일": email || "-",
+          "문의 내용": message
+        })
+      }).then(r => { if (!r.ok) throw new Error(r.status); });
+
+      const results = await Promise.allSettled([saveToDb, sendEmail]);
+      if (results.every(r => r.status === "rejected")) throw new Error("both failed");
       form.reset();
       show("문의가 접수되었습니다. 확인 후 연락드리겠습니다.", true);
     } catch (err) {
