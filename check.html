@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>우리 공장 설비 관리 자가진단 | Brenn</title>
+<meta name="description" content="질문 10개로 알아보는 우리 공장 설비 관리 수준. 계측기 교정, 예비 부품, 회전기계 점검, 전기 설비까지 지금 가장 먼저 챙길 곳을 알려 드립니다.">
+<link rel="canonical" href="https://brenn.co.kr/check.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Brenn">
+<meta property="og:title" content="우리 공장 설비 관리 자가진단 | Brenn">
+<meta property="og:description" content="질문 10개로 알아보는 우리 공장 설비 관리 수준과 가장 먼저 챙길 곳.">
+<meta property="og:url" content="https://brenn.co.kr/check.html">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#fff; --ink:#14181f; --muted:#5b6473; --line:#e3e6eb; --panel:#f5f6f8; --accent:#d9481f; --good:#1f7a55; --mid:#b7791f; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"Noto Sans KR",sans-serif; background:var(--bg); color:var(--ink); line-height:1.7; }
+  .wrap { max-width:760px; margin:0 auto; padding:0 22px; }
+  header { border-bottom:1px solid var(--line); }
+  header .wrap { display:flex; align-items:center; height:64px; }
+  .logo { font-weight:900; font-size:24px; letter-spacing:1px; color:var(--ink); text-decoration:none; }
+  .logo span { color:var(--accent); }
+  .hero { padding:44px 0 18px; }
+  .tag { color:var(--accent); font-weight:700; font-size:13px; letter-spacing:2px; }
+  h1 { font-size:30px; font-weight:900; line-height:1.35; margin:10px 0 12px; }
+  .lead { color:var(--muted); }
+  .bar { height:6px; background:var(--line); border-radius:6px; overflow:hidden; margin:20px 0; position:sticky; top:0; }
+  .bar i { display:block; height:100%; width:0; background:var(--accent); transition:width .2s; }
+  .q { background:var(--panel); border-radius:12px; padding:18px; margin-bottom:14px; }
+  .q .cat { font-size:12px; font-weight:700; color:var(--accent); letter-spacing:1px; }
+  .q h3 { font-size:17px; margin:4px 0 12px; }
+  .opts { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
+  .opt { font:inherit; font-size:15px; background:#fff; border:1px solid var(--line); border-radius:10px; padding:11px 6px; cursor:pointer; color:var(--ink); }
+  .opt.on { border-color:var(--accent); background:#fdeee8; font-weight:700; }
+  .go { width:100%; font:inherit; font-size:17px; font-weight:700; background:var(--accent); color:#fff; border:0; border-radius:12px; padding:15px; cursor:pointer; margin:8px 0 30px; }
+  .go:disabled { background:#c9ccd2; }
+  .res { display:none; padding-bottom:20px; }
+  .score { text-align:center; background:var(--panel); border-radius:16px; padding:28px 20px; margin-bottom:18px; }
+  .score b { display:block; font-size:56px; font-weight:900; line-height:1.1; }
+  .score .grade { display:inline-block; margin-top:8px; font-weight:700; padding:3px 12px; border-radius:20px; color:#fff; }
+  .score p { color:var(--muted); margin-top:10px; }
+  .cats { display:grid; gap:10px; margin-bottom:22px; }
+  .crow { display:grid; grid-template-columns:110px 1fr 44px; gap:10px; align-items:center; font-size:15px; }
+  .crow .track { height:10px; background:var(--line); border-radius:10px; overflow:hidden; }
+  .crow .track i { display:block; height:100%; border-radius:10px; }
+  h2 { font-size:21px; font-weight:900; margin:24px 0 10px; }
+  .fix { border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:10px; padding:14px 16px; margin-bottom:10px; }
+  .fix b { display:block; margin-bottom:4px; }
+  .fix p { color:var(--muted); font-size:15px; }
+  .fix a { color:var(--accent); font-weight:700; text-decoration:none; font-size:14px; }
+  .cta { background:#14181f; color:#fff; border-radius:14px; padding:22px; margin-top:22px; }
+  .cta p { color:#c9ccd2; font-size:15px; margin:6px 0 14px; }
+  .cta a { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; font-weight:700; border-radius:10px; padding:11px 18px; }
+  .again { font:inherit; background:#fff; border:1px solid var(--line); border-radius:10px; padding:10px 16px; cursor:pointer; margin-top:14px; }
+  .note { color:var(--muted); font-size:13px; margin:18px 0 40px; }
+  footer { border-top:1px solid var(--line); padding:24px 0; color:var(--muted); font-size:13px; }
+  @media (max-width:560px) { h1 { font-size:25px; } .crow { grid-template-columns:90px 1fr 40px; font-size:14px; } }
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="/">Bren<span>n</span></a></div></header>
+<main class="wrap">
+  <section class="hero">
+    <div class="tag">SELF CHECK</div>
+    <h1>우리 공장 설비 관리,<br>지금 몇 점일까요?</h1>
+    <p class="lead">질문 10개에 "예 / 일부만 / 아니요"로 답해 보세요. 3분이면 끝나고, 지금 가장 먼저 챙겨야 할 곳을 알려 드립니다.</p>
+  </section>
+  <div class="bar"><i id="bar"></i></div>
+  <div id="qs"></div>
+  <button class="go" id="go" disabled>결과 보기</button>
+  <section class="res" id="res"></section>
+  <p class="note">참고용 자가진단입니다. 법정 점검이나 전문 진단을 대신하지 않습니다.</p>
+</main>
+<footer><div class="wrap">© 2026 Brenn. All rights reserved.</div></footer>
+<script>
+const CATS={cal:"계측기 교정",spare:"예비 부품",rot:"회전기계·증발설비",elec:"전기 설비",rec:"기록·담당자"};
+const Q=[
+ ["cal","압력계·온도계·유량계 같은 계측기의 교정 만료일을 한눈에 볼 수 있는 목록이 있나요?"],
+ ["cal","교정 기한이 지난 계측기 없이, 기한 전에 미리 교정을 맡기고 있나요?"],
+ ["spare","자주 교체하는 소모품(실, 오링, 필터, 베어링 등)의 예비품을 공장에 갖춰 두고 있나요?"],
+ ["spare","주요 부품이 고장 나면 어디서 얼마나 걸려 구할 수 있는지 알고 있나요?"],
+ ["rot","압축기·펌프·블로워의 진동, 소음, 온도를 정해진 주기로 점검하고 기록하나요?"],
+ ["rot","증발·농축 설비나 열교환기의 성능(처리량, 온도 차)이 처음보다 떨어지지 않았는지 확인하고 있나요?"],
+ ["elec","전기 설비(수배전반, 모터, 인버터)의 정기 점검을 받고 그 결과를 보관하고 있나요?"],
+ ["elec","인버터나 모터에서 경고나 이상 발열이 생겼을 때 바로 연락할 곳이 정해져 있나요?"],
+ ["rec","설비별로 언제 무엇을 고치고 바꿨는지 이력이 남아 있나요?"],
+ ["rec","설비 관리 담당자가 정해져 있고, 그 사람이 없을 때도 다른 사람이 이어받을 수 있나요?"]
+];
+const TIPS={
+ cal:{t:"계측기 교정 관리가 가장 시급합니다",d:"교정이 지난 계측기는 숫자를 믿을 수 없어 공정 이상을 늦게 알아차리게 됩니다. 계측기마다 이름, 위치, 마지막 교정일, 다음 교정일을 한 장의 표로 만들고, 만료 한 달 전에 알림을 받도록 해 두세요.",a:null},
+ spare:{t:"예비 부품부터 갖춰 두세요",d:"설비가 멈추는 시간의 대부분은 고치는 시간이 아니라 부품을 기다리는 시간입니다. 교체가 잦은 실, 오링, 필터부터 최소 1세트씩 갖추고, 주요 부품은 구매처와 납기를 미리 확인해 두세요.",a:["/carbon-seal.html","카본 실은 왜 가장 자주 교체할까"]},
+ rot:{t:"회전기계·증발설비 점검 주기를 정하세요",d:"압축기와 펌프는 고장 나기 전에 진동과 온도가 먼저 변합니다. 매주 같은 자리에서 진동·온도·소리를 확인해 기록만 해도 큰 고장을 미리 막을 수 있습니다.",a:["/shaft-seal.html","샤프트 실과 실 스팀 관리 포인트"]},
+ elec:{t:"전기 설비 점검과 연락처를 챙기세요",d:"인버터와 모터는 문제가 생기면 공정 전체가 멈춥니다. 정기 점검 결과를 보관하고, 경고가 떴을 때 바로 부를 수 있는 업체와 연락처를 정해 두세요.",a:["/inverter-igv-dol.html","인버터와 IGV+DOL은 뭐가 다를까"]},
+ rec:{t:"기록과 담당자부터 정리하세요",d:"이력이 없으면 같은 고장이 반복돼도 원인을 찾기 어렵고, 담당자가 바뀌면 관리가 끊깁니다. 언제, 무엇을, 왜 바꿨는지 한 줄씩이라도 남기고, 담당자와 대리자를 정해 두세요.",a:null}
+};
+const VAL=[2,1,0], ans=Array(Q.length).fill(null);
+const qs=document.getElementById("qs"),go=document.getElementById("go"),bar=document.getElementById("bar"),res=document.getElementById("res");
+qs.innerHTML=Q.map((q,i)=>`<div class="q"><div class="cat">${CATS[q[0]]}</div><h3>${i+1}. ${q[1]}</h3><div class="opts">${["예","일부만","아니요"].map((o,j)=>`<button class="opt" data-q="${i}" data-a="${j}">${o}</button>`).join("")}</div></div>`).join("");
+qs.addEventListener("click",e=>{const b=e.target.closest(".opt");if(!b)return;ans[+b.dataset.q]=+b.dataset.a;b.parentNode.querySelectorAll(".opt").forEach(x=>x.classList.toggle("on",x===b));const n=ans.filter(a=>a!==null).length;bar.style.width=n/Q.length*100+"%";go.disabled=n<Q.length;});
+go.onclick=()=>{
+  const cs={};Q.forEach((q,i)=>{cs[q[0]]=(cs[q[0]]||0)+VAL[ans[i]];});
+  const total=Math.round(Object.values(cs).reduce((a,b)=>a+b,0)/(Q.length*2)*100);
+  const [g,gc,gt]=total>=80?["양호","var(--good)","기본은 잘 챙기고 계십니다. 약한 한 곳만 보완하면 됩니다."]:total>=50?["보통","var(--mid)","기본은 있지만 빈틈이 있습니다. 아래 순서대로 하나씩 채워 보세요."]:["주의","var(--accent)","설비가 갑자기 멈출 위험이 큽니다. 아래 항목부터 바로 챙기세요."];
+  const pct=k=>Math.round(cs[k]/4*100);
+  const order=Object.keys(CATS).sort((a,b)=>cs[a]-cs[b]);
+  const weak=order.filter(k=>cs[k]<4).slice(0,3);
+  res.innerHTML=`<div class="score"><div>우리 공장 설비 관리 점수</div><b>${total}점</b><span class="grade" style="background:${gc}">${g}</span><p>${gt}</p></div>
+  <div class="cats">${Object.keys(CATS).map(k=>{const p=pct(k),c=p>=75?"var(--good)":p>=50?"var(--mid)":"var(--accent)";return `<div class="crow"><span>${CATS[k]}</span><span class="track"><i style="width:${p}%;background:${c}"></i></span><span>${p}</span></div>`}).join("")}</div>
+  ${weak.length?`<h2>지금 먼저 챙길 곳</h2>`+weak.map((k,i)=>{const t=TIPS[k];return `<div class="fix"><b>${i+1}. ${t.t}</b><p>${t.d}</p>${t.a?`<a href="${t.a[0]}">관련 글: ${t.a[1]} →</a>`:""}</div>`}).join(""):`<h2>모든 항목이 양호합니다</h2><p class="lead">지금처럼 기록과 점검을 이어 가시면 됩니다.</p>`}
+  <div class="cta"><b>결과를 두고 상담이 필요하신가요?</b><p>부족한 항목을 어떻게 채울지, 우리 공장 상황에 맞춰 함께 정리해 드립니다.</p><a href="/#contact">문의 남기기 →</a></div>
+  <button class="again" onclick="location.reload()">다시 하기</button>`;
+  res.style.display="block";qs.style.display="none";go.style.display="none";bar.parentNode.style.display="none";
+  window.scrollTo({top:0,behavior:"smooth"});
+};
+</script>
+</body>
+</html>
