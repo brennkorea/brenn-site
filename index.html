@@ -59,6 +59,10 @@
   .post .cat { font-size: 13px; font-weight: 700; color: var(--accent); }
   .post h3 { font-size: 19px; margin: 4px 0 6px; }
   .post p { color: var(--muted); font-size: 15px; }
+  .post .star { display: inline-block; margin-left: 8px; color: var(--accent); animation: blink 1.2s ease-in-out infinite; }
+  @keyframes blink { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: .25; transform: scale(.85); } }
+  .from-note { font-size: 14px; color: var(--muted); }
+  .from-note b { color: var(--ink); }
 
   .meaning { background: var(--ink); color: #fff; }
   .meaning h2 { color: #fff; }
@@ -226,6 +230,7 @@
           보유 기간: 동의 철회 시까지 (요청 시 즉시 삭제)
           <label><input type="checkbox" id="consent"> 위 개인정보 수집·이용에 동의합니다. <span class="req">*</span></label>
         </div>
+        <p class="from-note" id="fromNote" hidden></p>
         <button type="submit" id="submitBtn">문의 보내기</button>
         <p class="msg" id="formMsg" role="status"></p>
       </form>
@@ -246,6 +251,38 @@
   const btn = document.getElementById("submitBtn");
   const msg = document.getElementById("formMsg");
   const val = id => document.getElementById(id).value.trim();
+
+  // 어느 글에서 왔는지: /?from=o-ring
+  const postTitles = {};
+  document.querySelectorAll("a.post").forEach(a => {
+    const m = a.getAttribute("href").match(/^\/([\w-]+)\.html$/);
+    if (m) postTitles[m[1]] = a.querySelector("h3").textContent.trim();
+  });
+  const fromSlug = new URLSearchParams(location.search).get("from");
+  const sourcePost = postTitles[fromSlug] ? fromSlug : null;
+  if (sourcePost) {
+    const note = document.getElementById("fromNote");
+    note.innerHTML = "관련 글: <b></b>";
+    note.querySelector("b").textContent = postTitles[sourcePost];
+    note.hidden = false;
+  }
+
+  // 아직 확인 안 한 문의가 있는 글에 반짝이는 별 표시
+  fetch(SUPABASE_URL + "/rest/v1/rpc/posts_with_new_inquiries", {
+    method: "POST",
+    headers: { "apikey": SUPABASE_KEY, "Content-Type": "application/json" },
+    body: "{}"
+  }).then(r => r.ok ? r.json() : []).then(rows => {
+    const slugs = new Set((rows || []).map(r => typeof r === "string" ? r : Object.values(r)[0]));
+    document.querySelectorAll("a.post").forEach(a => {
+      const m = a.getAttribute("href").match(/^\/([\w-]+)\.html$/);
+      if (m && slugs.has(m[1])) {
+        const star = document.createElement("span");
+        star.className = "star"; star.textContent = "★"; star.title = "새 문의";
+        a.querySelector("h3").appendChild(star);
+      }
+    });
+  }).catch(() => {});
 
   function show(text, ok) {
     msg.textContent = text;
@@ -268,34 +305,30 @@
     btn.textContent = "보내는 중...";
     const company = val("company");
     try {
-      const saveToDb = fetch(SUPABASE_URL + "/rest/v1/inquiries", {
+      const row = { name, company: company || null, phone: phone || null, email: email || null, message, consent: true };
+      const insert = body => fetch(SUPABASE_URL + "/rest/v1/inquiries", {
         method: "POST",
-        headers: {
-          "apikey": SUPABASE_KEY,
-          "Content-Type": "application/json",
-          "Prefer": "return=minimal"
-        },
-        body: JSON.stringify({
-          name,
-          company: company || null,
-          phone: phone || null,
-          email: email || null,
-          message,
-          consent: true
-        })
-      }).then(r => { if (!r.ok) throw new Error(r.status); });
+        headers: { "apikey": SUPABASE_KEY, "Content-Type": "application/json", "Prefer": "return=minimal" },
+        body: JSON.stringify(body)
+      });
+      const saveToDb = (async () => {
+        let r = await insert(sourcePost ? { ...row, source_post: sourcePost } : row);
+        if (!r.ok && sourcePost) r = await insert(row);
+        if (!r.ok) throw new Error(r.status);
+      })();
 
       const sendEmail = fetch("https://api.web3forms.com/submit", {
         method: "POST",
         headers: { "Content-Type": "application/json", "Accept": "application/json" },
         body: JSON.stringify({
           access_key: WEB3FORMS_KEY,
-          subject: "[Brenn] 새 문의 - " + name + (company ? " (" + company + ")" : ""),
+          subject: "[Brenn] 새 문의" + (sourcePost ? " [" + postTitles[sourcePost] + "]" : "") + " - " + name + (company ? " (" + company + ")" : ""),
           from_name: "Brenn 사이트",
           "이름": name,
           "회사명": company || "-",
           "연락처": phone || "-",
           "이메일": email || "-",
+          "관련 글": sourcePost ? postTitles[sourcePost] : "-",
           "문의 내용": message
         })
       }).then(r => { if (!r.ok) throw new Error(r.status); });
