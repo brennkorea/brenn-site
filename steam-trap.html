@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>스팀 트랩 점검법, 새는지 막혔는지 알아보기 | Brenn</title>
+<meta name="description" content="스팀 트랩의 역할과 종류, 열림·닫힘 고장, 눈·온도·소리로 확인하는 간단한 점검 방법을 정리했습니다.">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="canonical" href="https://brenn.co.kr/steam-trap.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Brenn">
+<meta property="og:title" content="스팀 트랩 점검법, 새는지 막혔는지 알아보기 | Brenn">
+<meta property="og:description" content="스팀 트랩의 역할과 종류, 열림·닫힘 고장, 눈·온도·소리로 확인하는 간단한 점검 방법을 정리했습니다.">
+<meta property="og:url" content="https://brenn.co.kr/steam-trap.html">
+<style>
+  :root {
+    --bg: #ffffff;
+    --ink: #14181f;
+    --muted: #5b6473;
+    --line: #e3e6eb;
+    --panel: #f5f6f8;
+    --accent: #d9481f;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Noto Sans KR", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.8; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  header { border-bottom: 1px solid var(--line); }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+  .logo { font-weight: 900; font-size: 26px; letter-spacing: 1px; color: var(--ink); text-decoration: none; }
+  .logo span { color: var(--accent); }
+  nav a { color: var(--muted); text-decoration: none; margin-left: 24px; font-size: 15px; }
+  nav a:hover { color: var(--ink); }
+
+  article { max-width: 720px; margin: 0 auto; padding: 72px 24px 96px; }
+  .tag { color: var(--accent); font-weight: 700; font-size: 14px; letter-spacing: 2px; }
+  h1 { font-size: 36px; font-weight: 900; line-height: 1.35; margin: 12px 0 16px; }
+  .summary { font-size: 18px; color: var(--muted); padding-bottom: 32px; border-bottom: 1px solid var(--line); }
+  h2 { font-size: 24px; font-weight: 900; margin: 48px 0 12px; }
+  p { margin-bottom: 14px; }
+  ul { margin: 0 0 14px 20px; }
+  li { margin-bottom: 6px; }
+  strong { font-weight: 700; }
+  .box { background: var(--panel); border-radius: 10px; padding: 20px 24px; margin: 20px 0; }
+  .box p:last-child { margin-bottom: 0; }
+  table { width: 100%; border-collapse: collapse; margin: 16px 0 8px; font-size: 15px; }
+  th, td { border-bottom: 1px solid var(--line); padding: 12px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--panel); font-weight: 700; }
+  figure { margin: 24px 0; }
+  figure svg { width: 100%; height: auto; display: block; }
+  figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-top: 8px; }
+  article p a { color: var(--accent); font-weight: 500; }
+  .cta { margin-top: 56px; background: var(--ink); color: #fff; border-radius: 12px; padding: 32px; }
+  .cta p { color: #c9ced6; margin-bottom: 18px; }
+  .cta a { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; font-weight: 700; padding: 12px 24px; border-radius: 8px; }
+  footer { padding: 40px 0; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); }
+  @media (max-width: 760px) { h1 { font-size: 28px; } nav { display: none; } table { font-size: 14px; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="/">BRENN<span>.</span></a>
+    <nav>
+      <a href="/#services">하는 일</a>
+      <a href="/#posts">설비 정보</a>
+      <a href="/?from=steam-trap#contact">문의하기</a>
+    </nav>
+  </div>
+</header>
+
+<article>
+  <div class="tag">설비 유지보수 정보</div>
+  <h1>스팀 트랩 점검법,<br>새는지 막혔는지 알아보기</h1>
+  <p class="summary">스팀 트랩은 공장 곳곳에 수십 개씩 달려 있지만, 고장 나도 눈에 잘 띄지 않습니다. 새는 트랩은 연료비를 조용히 새게 하고, 막힌 트랩은 설비 효율을 떨어뜨립니다. 트랩이 하는 일과 간단한 점검 방법을 정리했습니다.</p>
+
+  <h2>스팀 트랩이란?</h2>
+  <p>스팀이 배관을 지나면서 식으면 일부가 물(응축수)이 됩니다. 이 물이 배관에 고이면 열 전달이 나빠지고, 심하면 배관을 때리는 워터해머가 생깁니다. 스팀 트랩은 <strong>응축수만 내보내고 스팀은 붙잡아 두는 자동 밸브</strong>입니다.</p>
+  <figure>
+<svg viewBox="0 0 640 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="스팀 트랩의 역할"><rect width="640" height="270" fill="#f5f6f8" rx="12"/><rect x="20" y="70" width="380" height="44" fill="#e9eef3" stroke="#14181f" stroke-width="2"/><rect x="22" y="100" width="376" height="12" fill="#9cc3e6"/><line x1="60" y1="86" x2="103.0" y2="86.0" stroke="#5b6473" stroke-width="2"/><polygon points="110,86 101.0,90.3 101.0,81.7" fill="#5b6473"/><line x1="150" y1="86" x2="193.0" y2="86.0" stroke="#5b6473" stroke-width="2"/><polygon points="200,86 191.0,90.3 191.0,81.7" fill="#5b6473"/><line x1="240" y1="86" x2="283.0" y2="86.0" stroke="#5b6473" stroke-width="2"/><polygon points="290,86 281.0,90.3 281.0,81.7" fill="#5b6473"/><text x="110" y="60" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="14" font-weight="700" fill="#14181f">스팀 배관</text><text x="210" y="136" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="12" font-weight="700" fill="#2f6fb0">식으면서 생긴 응축수(물)</text><rect x="398" y="70" width="40" height="44" fill="#e9eef3" stroke="#14181f" stroke-width="2"/><rect x="400" y="100" width="36" height="12" fill="#9cc3e6"/><rect x="410" y="114" width="16" height="50" fill="#9cc3e6" stroke="#14181f" stroke-width="2"/><rect x="388" y="164" width="60" height="50" rx="10" fill="#d9481f"/><text x="418" y="194" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="14" font-weight="700" fill="#fff">트랩</text><rect x="448" y="182" width="120" height="14" fill="#9cc3e6" stroke="#14181f" stroke-width="1.5"/><line x1="470" y1="189" x2="593.0" y2="189.0" stroke="#2f6fb0" stroke-width="3"/><polygon points="600,189 591.0,193.3 591.0,184.7" fill="#2f6fb0"/><text x="540" y="176" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="13" font-weight="700" fill="#2f6fb0">물만 내보냄</text><text x="530" y="90" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="13" font-weight="700" fill="#14181f">스팀은 막아서</text><text x="530" y="108" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="13" font-weight="700" fill="#14181f">배관 안에 붙잡아 둠</text></svg>
+  <figcaption>스팀 트랩은 응축수만 빼내고 스팀은 배관에 남겨 둡니다 (개념도)</figcaption>
+  </figure>
+
+  <h2>종류는 크게 세 가지</h2>
+  <table>
+    <tr><th>방식</th><th>작동 원리</th><th>특징</th></tr>
+    <tr><td><strong>기계식</strong><br>(플로트·버킷)</td><td>물이 차면 뜨는 부력으로 밸브를 엶</td><td>응축수가 많은 곳에 적합, 크기가 큰 편</td></tr>
+    <tr><td><strong>온도식</strong><br>(서모스태틱)</td><td>물과 스팀의 온도 차이로 열고 닫음</td><td>작고 가벼움, 물이 조금 식어야 배출</td></tr>
+    <tr><td><strong>열역학식</strong><br>(디스크)</td><td>흐름 속도와 압력 차이로 디스크가 움직임</td><td>구조가 단순하고 튼튼, 딸깍거리는 작동 소리</td></tr>
+  </table>
+  <p>점검할 때는 어떤 방식인지 먼저 알아야 합니다. 방식마다 정상일 때의 배출 모양과 소리가 다르기 때문입니다.</p>
+
+  <h2>고장은 두 가지</h2>
+  <figure>
+<svg viewBox="0 0 640 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="스팀 트랩의 두 가지 고장"><rect width="640" height="210" fill="#f5f6f8" rx="12"/><rect x="10" y="60" width="150" height="34" fill="#e9eef3" stroke="#14181f" stroke-width="2"/><rect x="160" y="52" width="60" height="50" rx="10" fill="#d9481f"/><rect x="220" y="70" width="70" height="14" fill="#9cc3e6" stroke="#14181f" stroke-width="1.5"/><ellipse cx="300" cy="70" rx="10" ry="7" fill="#fff" stroke="#5b6473" stroke-width="1.5" opacity="0.95"/><ellipse cx="306" cy="56" rx="15" ry="10" fill="#fff" stroke="#5b6473" stroke-width="1.5" opacity="0.7999999999999999"/><ellipse cx="312" cy="42" rx="20" ry="13" fill="#fff" stroke="#5b6473" stroke-width="1.5" opacity="0.6499999999999999"/><ellipse cx="318" cy="28" rx="25" ry="16" fill="#fff" stroke="#5b6473" stroke-width="1.5" opacity="0.5"/><text x="150" y="140" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="17" font-weight="900" fill="#d9481f">열림 고장 (스팀이 샘)</text><text x="150" y="164" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="13" font-weight="400" fill="#5b6473">스팀이 계속 빠져나감</text><text x="150" y="184" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="13" font-weight="400" fill="#5b6473">→ 연료·전기 낭비</text><rect x="340" y="60" width="150" height="34" fill="#e9eef3" stroke="#14181f" stroke-width="2"/><rect x="342" y="64" width="146" height="28" fill="#9cc3e6"/><rect x="490" y="52" width="60" height="50" rx="10" fill="#5b6473"/><rect x="550" y="70" width="70" height="14" fill="#fff" stroke="#14181f" stroke-width="1.5"/><text x="588" y="66" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="18" font-weight="900" fill="#d9481f">✕</text><text x="480" y="140" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="17" font-weight="900" fill="#2f6fb0">닫힘 고장 (물이 고임)</text><text x="480" y="164" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="13" font-weight="400" fill="#5b6473">응축수가 안 빠짐</text><text x="480" y="184" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="13" font-weight="400" fill="#5b6473">→ 워터해머, 효율 저하</text></svg>
+  <figcaption>열림 고장과 닫힘 고장</figcaption>
+  </figure>
+
+  <ul>
+    <li><strong>열림 고장(누설)</strong>: 밸브가 제대로 닫히지 않아 스팀이 계속 빠져나갑니다. 겉으로는 잘 돌아가는 것처럼 보여서 오래 방치되기 쉽고, 그만큼 연료비가 샙니다.</li>
+    <li><strong>닫힘 고장(막힘)</strong>: 찌꺼기가 끼거나 부품이 망가져 물이 빠지지 않습니다. 배관과 설비에 물이 고여 효율이 떨어지고 워터해머가 생깁니다.</li>
+  </ul>
+
+  <h2>간단한 점검 방법 세 가지</h2>
+  <figure>
+<svg viewBox="0 0 640 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="스팀 트랩 점검 방법 세 가지"><rect width="640" height="240" fill="#f5f6f8" rx="12"/><rect x="20" y="20" width="190" height="200" rx="12" fill="#fff" stroke="#e3e6eb" stroke-width="2"/><ellipse cx="115" cy="80" rx="40" ry="22" fill="none" stroke="#14181f" stroke-width="3"/><circle cx="115" cy="80" r="12" fill="#14181f"/><text x="115" y="140" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="16" font-weight="900" fill="#14181f">① 눈으로 보기</text><text x="115" y="166" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="12" font-weight="400" fill="#5b6473">배출구 모양 확인</text><text x="115" y="186" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="12" font-weight="400" fill="#5b6473">계속 뿜으면 누설 의심</text><rect x="225" y="20" width="190" height="200" rx="12" fill="#fff" stroke="#e3e6eb" stroke-width="2"/><rect x="322" y="46" width="14" height="60" rx="7" fill="none" stroke="#14181f" stroke-width="3"/><circle cx="329" cy="110" r="12" fill="#d9481f"/><rect x="326" y="70" width="6" height="34" fill="#d9481f"/><text x="320" y="140" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="16" font-weight="900" fill="#14181f">② 온도 재기</text><text x="320" y="166" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="12" font-weight="400" fill="#5b6473">트랩 앞뒤 온도 비교</text><text x="320" y="186" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="12" font-weight="400" fill="#5b6473">앞이 차가우면 막힘 의심</text><rect x="430" y="20" width="190" height="200" rx="12" fill="#fff" stroke="#e3e6eb" stroke-width="2"/><path d="M500,50 C540,40 560,80 535,100 C522,110 528,120 515,124" fill="none" stroke="#14181f" stroke-width="3"/><path d="M555,66 q8,16 0,32" fill="none" stroke="#2f6fb0" stroke-width="2.5"/><path d="M567,62 q8,16 0,32" fill="none" stroke="#2f6fb0" stroke-width="2.5"/><path d="M579,58 q8,16 0,32" fill="none" stroke="#2f6fb0" stroke-width="2.5"/><text x="525" y="140" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="16" font-weight="900" fill="#14181f">③ 소리 듣기</text><text x="525" y="166" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="12" font-weight="400" fill="#5b6473">청음봉·초음파 측정기</text><text x="525" y="186" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="12" font-weight="400" fill="#5b6473">쉬~ 소리가 계속되면 누설</text></svg>
+  <figcaption>눈, 온도, 소리로 트랩 상태를 확인합니다</figcaption>
+  </figure>
+
+  <p><strong>① 눈으로 보기</strong><br>배출구가 열려 있는 트랩이면 나오는 모양을 봅니다. 응축수가 나오면서 생기는 하얀 김(플래시 스팀)은 정상입니다. 하지만 배출구 바로 앞이 투명하고 세게 <strong>계속 뿜어져 나오면</strong> 스팀이 새는 것을 의심합니다.</p>
+  <p><strong>② 온도 재기</strong><br>적외선 온도계로 트랩 앞(inlet)과 뒤(discharge)를 잽니다. 트랩 앞이 스팀 온도보다 <strong>눈에 띄게 차가우면</strong> 물이 고여 막힌 것을 의심합니다. 반대로 뒤쪽도 앞쪽만큼 뜨거우면 스팀이 그대로 빠져나가고 있을 수 있습니다.</p>
+  <p><strong>③ 소리 듣기</strong><br>청음봉이나 초음파 측정기를 트랩에 대고 듣습니다. 정상 트랩은 배출할 때만 소리가 나고 조용해지기를 반복합니다. <strong>쉬~ 하는 소리가 끊이지 않으면</strong> 누설을 의심합니다.</p>
+  <div class="box">
+    <p><strong>하나만으로 판단하지 마세요</strong></p>
+    <p>세 가지 방법은 각각 헷갈릴 때가 있습니다. 두 가지 이상을 같이 보고, 이상하면 스트레이너 막힘도 함께 확인하세요. 트랩 앞 스트레이너가 막혀도 트랩이 고장 난 것처럼 보입니다.</p>
+  </div>
+
+  <h2>점검 주기와 관리 요령</h2>
+  <ul>
+    <li>트랩은 <strong>1년에 한 번 이상</strong> 전체를 점검하고, 중요한 설비에 달린 트랩은 더 자주 봅니다.</li>
+    <li>트랩마다 번호표를 붙이고 위치, 방식, 점검 결과를 목록으로 관리하면 다음 점검이 훨씬 빨라집니다.</li>
+    <li>스트레이너는 정기적으로 열어 청소합니다.</li>
+    <li>고장 난 트랩은 같은 방식, 같은 압력·용량 규격으로 교체합니다.</li>
+  </ul>
+
+  <div class="cta">
+    <p>스팀 트랩 점검이나 교체 규격 선정이 필요하시면 편하게 문의해 주세요.</p>
+    <a href="/?from=steam-trap#contact">문의하기</a>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">© 2026 Brenn. All rights reserved. · <a href="/privacy.html" style="color:inherit">개인정보처리방침</a></div>
+</footer>
+
+</body>
+</html>
