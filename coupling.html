@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>커플링 점검과 교체, 축 정렬부터 디스크 팩까지 | Brenn</title>
+<meta name="description" content="모터와 팬·압축기를 잇는 커플링. 축 정렬 확인, 디스크 팩(라멜라)과 볼트 교체, 커플링 전체 교체 시점과 요령을 정리했습니다.">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="canonical" href="https://brenn.co.kr/coupling.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Brenn">
+<meta property="og:title" content="커플링 점검과 교체, 축 정렬부터 디스크 팩까지 | Brenn">
+<meta property="og:description" content="모터와 팬·압축기를 잇는 커플링. 축 정렬 확인, 디스크 팩(라멜라)과 볼트 교체, 커플링 전체 교체 시점과 요령을 정리했습니다.">
+<meta property="og:url" content="https://brenn.co.kr/coupling.html">
+<style>
+  :root {
+    --bg: #ffffff;
+    --ink: #14181f;
+    --muted: #5b6473;
+    --line: #e3e6eb;
+    --panel: #f5f6f8;
+    --accent: #d9481f;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Noto Sans KR", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.8; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  header { border-bottom: 1px solid var(--line); }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+  .logo { font-weight: 900; font-size: 26px; letter-spacing: 1px; color: var(--ink); text-decoration: none; }
+  .logo span { color: var(--accent); }
+  nav a { color: var(--muted); text-decoration: none; margin-left: 24px; font-size: 15px; }
+  nav a:hover { color: var(--ink); }
+
+  article { max-width: 720px; margin: 0 auto; padding: 72px 24px 96px; }
+  .tag { color: var(--accent); font-weight: 700; font-size: 14px; letter-spacing: 2px; }
+  h1 { font-size: 36px; font-weight: 900; line-height: 1.35; margin: 12px 0 16px; }
+  .summary { font-size: 18px; color: var(--muted); padding-bottom: 32px; border-bottom: 1px solid var(--line); }
+  h2 { font-size: 24px; font-weight: 900; margin: 48px 0 12px; }
+  p { margin-bottom: 14px; }
+  ul { margin: 0 0 14px 20px; }
+  li { margin-bottom: 6px; }
+  strong { font-weight: 700; }
+  .box { background: var(--panel); border-radius: 10px; padding: 20px 24px; margin: 20px 0; }
+  .box p:last-child { margin-bottom: 0; }
+  table { width: 100%; border-collapse: collapse; margin: 16px 0 8px; font-size: 15px; }
+  th, td { border-bottom: 1px solid var(--line); padding: 12px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--panel); font-weight: 700; }
+  figure { margin: 24px 0; }
+  figure svg { width: 100%; height: auto; display: block; }
+  figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-top: 8px; }
+  article p a { color: var(--accent); font-weight: 500; }
+  .cta { margin-top: 56px; background: var(--ink); color: #fff; border-radius: 12px; padding: 32px; }
+  .cta p { color: #c9ced6; margin-bottom: 18px; }
+  .cta a { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; font-weight: 700; padding: 12px 24px; border-radius: 8px; }
+  footer { padding: 40px 0; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); }
+  @media (max-width: 760px) { h1 { font-size: 28px; } nav { display: none; } table { font-size: 14px; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="/">BRENN<span>.</span></a>
+    <nav>
+      <a href="/#services">하는 일</a>
+      <a href="/#posts">설비 정보</a>
+      <a href="/?from=coupling#contact">문의하기</a>
+    </nav>
+  </div>
+</header>
+
+<article>
+  <div class="tag">설비 유지보수 정보</div>
+  <h1>커플링 점검과 교체,<br>축 정렬부터 디스크 팩까지</h1>
+  <p class="summary">모터와 팬, 압축기, 펌프 사이에는 두 축을 이어 주는 커플링이 있습니다. 정비 계획표를 보면 커플링 항목은 보통 세 가지입니다. <strong>축 정렬 확인</strong>, <strong>디스크 팩과 볼트 교체</strong>, <strong>커플링 전체 교체</strong>입니다. 각각 무엇을 왜 하는지 정리했습니다.</p>
+
+  <h2>커플링이란?</h2>
+  <p>커플링은 모터 축과 기계 축을 이어 <strong>회전력을 전달하는 연결 부품</strong>입니다. 두 축을 아무리 정확히 맞춰도 열팽창이나 진동 때문에 아주 조금씩 어긋나는데, 커플링이 이 작은 어긋남을 받아 주어 베어링과 실이 상하지 않게 합니다.</p>
+  <figure>
+<svg viewBox="0 0 640 265" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="디스크 커플링의 위치와 구성"><rect width="640" height="265" fill="#f5f6f8" rx="12"/><rect x="24" y="75" width="150" height="110" rx="8" fill="#fff" stroke="#14181f" stroke-width="2"/><text x="99" y="135" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="16" font-weight="700" fill="#14181f">모터</text><rect x="466" y="70" width="150" height="120" rx="8" fill="#fff" stroke="#14181f" stroke-width="2"/><text x="541" y="128" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="15" font-weight="700" fill="#14181f">팬·압축기</text><text x="541" y="148" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="13" font-weight="400" fill="#5b6473">펌프</text><rect x="174" y="121" width="60" height="18" fill="#c9ced6" stroke="#14181f" stroke-width="1.5"/><rect x="406" y="121" width="60" height="18" fill="#c9ced6" stroke="#14181f" stroke-width="1.5"/><rect x="230" y="96" width="34" height="68" rx="4" fill="#c9ced6" stroke="#14181f" stroke-width="2"/><rect x="376" y="96" width="34" height="68" rx="4" fill="#c9ced6" stroke="#14181f" stroke-width="2"/><rect x="264" y="90" width="2" height="80" fill="#d9481f"/><rect x="266" y="90" width="2" height="80" fill="#d9481f"/><rect x="268" y="90" width="2" height="80" fill="#d9481f"/><rect x="270" y="90" width="2" height="80" fill="#d9481f"/><rect x="368" y="90" width="2" height="80" fill="#d9481f"/><rect x="370" y="90" width="2" height="80" fill="#d9481f"/><rect x="372" y="90" width="2" height="80" fill="#d9481f"/><rect x="374" y="90" width="2" height="80" fill="#d9481f"/><rect x="272" y="108" width="96" height="44" fill="#fff" stroke="#14181f" stroke-width="2"/><line x1="247" y1="96" x2="200" y2="46" stroke="#14181f" stroke-width="1"/><text x="200" y="60" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="13" font-weight="700" fill="#14181f">허브</text><line x1="268" y1="170" x2="250" y2="216" stroke="#14181f" stroke-width="1"/><text x="250" y="210" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="13" font-weight="700" fill="#14181f">디스크 팩(라멜라)</text><line x1="320" y1="108" x2="320" y2="46" stroke="#14181f" stroke-width="1"/><text x="320" y="60" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="13" font-weight="700" fill="#14181f">스페이서</text><line x1="393" y1="164" x2="430" y2="216" stroke="#14181f" stroke-width="1"/><text x="430" y="210" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="13" font-weight="700" fill="#14181f">허브</text></svg>
+  <figcaption>디스크 커플링의 일반적인 구성 (개념도)</figcaption>
+  </figure>
+
+  <p>커플링에는 기어식, 고무(조)식, 그리드식 등 여러 종류가 있습니다. 고속으로 도는 팬이나 압축기에는 얇은 금속판을 겹친 <strong>디스크 커플링</strong>을 많이 씁니다. 윤활이 필요 없고 어긋남을 잘 흡수하기 때문입니다. 정비표에 나오는 "라멜라(lamella)"가 바로 이 얇은 판들입니다.</p>
+
+  <h2>1. 축 정렬 확인</h2>
+  <p>커플링 정비의 기본은 <strong>두 축이 한 줄로 맞는지</strong> 확인하는 것입니다. 어긋남은 크게 두 가지입니다.</p>
+  <figure>
+<svg viewBox="0 0 640 205" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="축 정렬 상태 세 가지"><rect width="640" height="205" fill="#f5f6f8" rx="12"/><rect x="18" y="66" width="70" height="48" rx="6" fill="#fff" stroke="#14181f" stroke-width="2"/><rect x="88" y="84" width="60" height="12" fill="#c9ced6" stroke="#14181f" stroke-width="1.2"/><rect x="148" y="66" width="56" height="48" rx="6" fill="#fff" stroke="#14181f" stroke-width="2"/><line x1="12" y1="90" x2="210" y2="90" stroke="#2f6fb0" stroke-width="1.5" stroke-dasharray="5 4"/><text x="111" y="160" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="15" font-weight="900" fill="#14181f">정상</text><text x="111" y="182" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="12" font-weight="400" fill="#5b6473">두 축이 한 줄</text><rect x="228" y="66" width="70" height="48" rx="6" fill="#fff" stroke="#14181f" stroke-width="2"/><rect x="298" y="84" width="30" height="12" fill="#c9ced6" stroke="#14181f" stroke-width="1.2"/><rect x="328" y="98" width="30" height="12" fill="#c9ced6" stroke="#14181f" stroke-width="1.2"/><rect x="358" y="80" width="56" height="48" rx="6" fill="#fff" stroke="#14181f" stroke-width="2"/><line x1="222" y1="90" x2="328" y2="90" stroke="#2f6fb0" stroke-width="1.5" stroke-dasharray="5 4"/><line x1="328" y1="104" x2="420" y2="104" stroke="#d9481f" stroke-width="1.5" stroke-dasharray="5 4"/><text x="321" y="160" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="15" font-weight="900" fill="#d9481f">평행 어긋남</text><text x="321" y="182" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="12" font-weight="400" fill="#5b6473">축 높이·좌우가 다름</text><rect x="436" y="66" width="70" height="48" rx="6" fill="#fff" stroke="#14181f" stroke-width="2"/><rect x="506" y="84" width="30" height="12" fill="#c9ced6" stroke="#14181f" stroke-width="1.2"/><line x1="430" y1="90" x2="536" y2="90" stroke="#2f6fb0" stroke-width="1.5" stroke-dasharray="5 4"/><g transform="rotate(-9 536 90)"><rect x="536" y="84" width="30" height="12" fill="#c9ced6" stroke="#14181f" stroke-width="1.2"/><rect x="566" y="66" width="56" height="48" rx="6" fill="#fff" stroke="#14181f" stroke-width="2"/><line x1="536" y1="90" x2="628" y2="90" stroke="#d9481f" stroke-width="1.5" stroke-dasharray="5 4"/></g><text x="529" y="160" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="15" font-weight="900" fill="#d9481f">각도 어긋남</text><text x="529" y="182" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="12" font-weight="400" fill="#5b6473">축이 비스듬히 만남</text></svg>
+  <figcaption>축 정렬 상태: 정상, 평행 어긋남, 각도 어긋남</figcaption>
+  </figure>
+
+  <ul>
+    <li><strong>평행 어긋남</strong>: 두 축이 나란하지만 높이나 좌우 위치가 다릅니다.</li>
+    <li><strong>각도 어긋남</strong>: 두 축이 비스듬한 각도로 만납니다.</li>
+  </ul>
+  <p>정렬이 틀어지면 진동이 커지고, <strong>베어링과 샤프트 실이 빨리 닳고</strong>, 커플링 디스크에도 무리가 갑니다. 다른 부품 수명을 줄이는 숨은 원인이 되는 셈입니다.</p>
+  <div class="box">
+    <p><strong>이럴 때 정렬을 다시 확인하세요</strong></p>
+    <p>설비를 새로 설치했을 때, 모터나 기계를 떼었다가 다시 달았을 때, 배관 공사를 한 뒤, 진동이 평소보다 커졌을 때, 그리고 정기 정비 때입니다. 측정은 다이얼 게이지나 레이저 정렬기로 하고, 허용 오차는 커플링 제조사 기준을 따릅니다.</p>
+  </div>
+
+  <h2>2. 디스크 팩(라멜라)과 볼트 교체</h2>
+  <p>디스크 팩은 얇은 판이 조금씩 휘면서 어긋남을 흡수합니다. 회전할 때마다 휘었다 펴지기를 반복하기 때문에, 오래 쓰면 <strong>피로 균열</strong>이 생길 수 있습니다. 그래서 정기적으로 점검하고 필요하면 교체하는 소모성 부품입니다.</p>
+  <figure>
+<svg viewBox="0 0 640 265" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="디스크 팩(라멜라) 구조"><rect width="640" height="265" fill="#f5f6f8" rx="12"/><circle cx="180" cy="120" r="80" fill="#d9481f" opacity="0.15" stroke="#d9481f" stroke-width="3"/><circle cx="180" cy="120" r="34" fill="#f5f6f8" stroke="#d9481f" stroke-width="3"/><circle cx="180.0" cy="63.0" r="9" fill="#14181f" stroke="#14181f" stroke-width="2"/><circle cx="229.4" cy="91.5" r="9" fill="#fff" stroke="#14181f" stroke-width="2"/><circle cx="229.4" cy="148.5" r="9" fill="#14181f" stroke="#14181f" stroke-width="2"/><circle cx="180.0" cy="177.0" r="9" fill="#fff" stroke="#14181f" stroke-width="2"/><circle cx="130.6" cy="148.5" r="9" fill="#14181f" stroke="#14181f" stroke-width="2"/><circle cx="130.6" cy="91.5" r="9" fill="#fff" stroke="#14181f" stroke-width="2"/><text x="180" y="125" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="13" font-weight="700" fill="#5b6473">축</text><text x="180" y="228" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="13" font-weight="700" fill="#14181f">볼트가 한 칸씩 번갈아</text><text x="180" y="246" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="13" font-weight="700" fill="#14181f">양쪽 허브에 체결</text><text x="500" y="40" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="14" font-weight="700" fill="#14181f">얇은 판을 여러 장 겹친 구조</text><rect x="380" y="60" width="240" height="8" rx="2" fill="#d9481f" opacity="0.55"/><rect x="380" y="72" width="240" height="8" rx="2" fill="#d9481f" opacity="0.6000000000000001"/><rect x="380" y="84" width="240" height="8" rx="2" fill="#d9481f" opacity="0.65"/><rect x="380" y="96" width="240" height="8" rx="2" fill="#d9481f" opacity="0.7000000000000001"/><rect x="380" y="108" width="240" height="8" rx="2" fill="#d9481f" opacity="0.75"/><rect x="380" y="120" width="240" height="8" rx="2" fill="#d9481f" opacity="0.8"/><rect x="380" y="132" width="240" height="8" rx="2" fill="#d9481f" opacity="0.8500000000000001"/><rect x="380" y="144" width="240" height="8" rx="2" fill="#d9481f" opacity="0.9000000000000001"/><polyline points="410,96 420,100 412,104" fill="none" stroke="#14181f" stroke-width="2.5"/><line x1="408" y1="100" x2="374" y2="100" stroke="#14181f" stroke-width="1"/><text x="370" y="104" text-anchor="end" font-family="Noto Sans KR, sans-serif" font-size="12" font-weight="700" fill="#d9481f">균열</text><text x="500" y="180" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="12" font-weight="400" fill="#5b6473">판이 조금씩 휘면서 축의 어긋남을 흡수</text><text x="500" y="204" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="12" font-weight="700" fill="#d9481f">반복해서 휘다 보면 피로 균열이 생김</text><circle cx="94" cy="20" r="0" /><circle cx="40" cy="28" r="6" fill="#14181f"/><text x="52" y="33" text-anchor="start" font-family="Noto Sans KR, sans-serif" font-size="11" font-weight="400" fill="#5b6473">한쪽 허브</text><circle cx="122" cy="28" r="6" fill="#fff" stroke="#14181f" stroke-width="2"/><text x="134" y="33" text-anchor="start" font-family="Noto Sans KR, sans-serif" font-size="11" font-weight="400" fill="#5b6473">반대쪽 허브</text></svg>
+  <figcaption>디스크 팩은 얇은 판을 겹쳐 만들고, 볼트로 양쪽 허브에 번갈아 체결합니다</figcaption>
+  </figure>
+
+  <p>점검할 때 확인할 것:</p>
+  <ul>
+    <li>판 가장자리나 볼트 구멍 주변에 <strong>균열</strong>이 없는지</li>
+    <li>판이 <strong>휘거나 벌어져</strong> 있지 않은지, 변색이 없는지</li>
+    <li>볼트가 <strong>풀리지 않았는지</strong> (조일 때 그어 둔 표시선이 어긋났는지)</li>
+    <li>커플링 가드 안에 <strong>금속 가루</strong>가 떨어져 있지 않은지</li>
+  </ul>
+  <p>교체할 때는 디스크 팩만 바꾸지 말고 <strong>볼트와 너트도 새것</strong>으로 함께 바꿉니다. 이 볼트는 정해진 힘(토크)으로 조여야 하는 부품이라, 한 번 쓴 볼트는 다시 쓰지 않는 것이 원칙입니다. 조이는 토크와 순서는 제조사 지침을 따르고, 교체 후에는 축 정렬을 다시 확인합니다.</p>
+
+  <h2>3. 커플링 전체 교체</h2>
+  <p>디스크 팩만이 아니라 허브와 스페이서까지 통째로 바꿔야 하는 경우도 있습니다.</p>
+  <ul>
+    <li>허브의 축 구멍이나 키 홈이 마모되어 헐거워졌을 때</li>
+    <li>과열, 충격, 큰 정렬 불량으로 허브나 스페이서가 변형되었을 때</li>
+    <li>디스크 팩이 갑자기 깨져 다른 부품까지 손상되었을 때</li>
+    <li>설비 운전 조건이 바뀌어 커플링 용량이 맞지 않게 되었을 때</li>
+  </ul>
+  <p>전체 교체는 설비를 오래 세워야 하는 작업이라, 정기 정비 기간에 맞춰 계획하는 것이 좋습니다.</p>
+
+  <h2>이상 신호와 안전</h2>
+  <div class="box">
+    <p>1. 진동이 평소보다 커지거나 회전할 때 덜컥거리는 소리가 난다.</p>
+    <p>2. 커플링 가드 주변에 금속 가루나 녹 가루가 보인다.</p>
+    <p>3. 베어링이나 샤프트 실이 유난히 자주 고장 난다.</p>
+    <p>커플링 점검은 반드시 설비를 정지하고 전원을 잠근 뒤 가드를 열어서 합니다. 돌고 있는 커플링에는 절대 손을 대지 마세요.</p>
+  </div>
+
+  <div class="cta">
+    <p>커플링 정렬 점검이나 디스크 팩·볼트 세트 준비가 필요하시면 편하게 문의해 주세요.</p>
+    <a href="/?from=coupling#contact">문의하기</a>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">© 2026 Brenn. All rights reserved. · <a href="/privacy.html" style="color:inherit">개인정보처리방침</a></div>
+</footer>
+
+</body>
+</html>
