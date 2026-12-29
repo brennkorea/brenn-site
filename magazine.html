@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이메일 매거진 신청 | Brenn</title>
+<meta name="description" content="설비 유지보수·부품 정보를 이메일로 받아 보세요. 무료이며 언제든 해지할 수 있습니다.">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#14181f; --muted:#5b6473; --line:#e3e6eb; --panel:#f5f6f8; --accent:#d9481f; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"Noto Sans KR",sans-serif; color:var(--ink); line-height:1.8; }
+  .wrap { max-width:760px; margin:0 auto; padding:0 22px; }
+  header { border-bottom:1px solid var(--line); }
+  header .wrap { display:flex; align-items:center; height:64px; }
+  .logo { font-weight:900; font-size:24px; letter-spacing:1px; color:var(--ink); text-decoration:none; }
+  .logo span { color:var(--accent); }
+  main { padding:44px 0 60px; }
+  h1 { font-size:28px; font-weight:900; margin-bottom:8px; }
+  .lead { color:var(--muted); margin-bottom:28px; }
+  h2 { font-size:18px; font-weight:900; margin:30px 0 8px; }
+  p, li { font-size:15px; }
+  ul { margin:6px 0 0 20px; }
+  table { width:100%; border-collapse:collapse; margin:10px 0; font-size:14px; }
+  th, td { border:1px solid var(--line); padding:9px 10px; text-align:left; vertical-align:top; }
+  th { background:var(--panel); }
+  a { color:var(--accent); }
+  .date { margin-top:36px; color:var(--muted); font-size:14px; }
+  footer { border-top:1px solid var(--line); padding:24px 0; color:var(--muted); font-size:13px; }
+
+  .logo { display:inline-flex !important; align-items:center; gap:8px; font-weight:900 !important; letter-spacing:0 !important; color:#14181f !important; text-decoration:none; }
+  .logo-mark { width:30px; height:30px; flex:none; }
+  .logo .logo-word { color:#14181f; }
+
+  .box { position:relative; border:1px solid #b9cfe6; background:#f2f7fc; border-radius:12px; padding:26px 24px 20px; margin:26px 0; }
+  .badges { position:absolute; top:-22px; right:18px; display:flex; gap:8px; }
+  .badges span { width:52px; height:52px; border-radius:50%; background:var(--accent); color:#fff; font-size:13px; font-weight:700; display:flex; align-items:center; justify-content:center; }
+  .box h2 { margin:0 0 10px; font-size:20px; }
+  .box ul { margin:8px 0 0 18px; }
+  form { margin-top:24px; }
+  label { display:block; font-weight:700; font-size:14px; margin:16px 0 6px; }
+  input[type=text], input[type=email] { width:100%; padding:12px 14px; border:1px solid var(--line); border-radius:8px; font-size:15px; font-family:inherit; }
+  .row { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  @media (max-width:600px){ .row { grid-template-columns:1fr; } }
+  .req { color:var(--accent); }
+  .consent { background:var(--panel); border-radius:8px; padding:14px 16px; margin-top:18px; font-size:13.5px; color:var(--muted); }
+  .consent label { display:flex; gap:10px; align-items:flex-start; font-weight:500; color:var(--ink); margin:8px 0 0; font-size:14px; }
+  .consent input { margin-top:6px; }
+  button { margin-top:22px; width:100%; max-width:420px; display:block; margin-left:auto; margin-right:auto; background:#14181f; color:#fff; border:0; border-radius:999px; padding:16px; font-size:16px; font-weight:700; font-family:inherit; cursor:pointer; }
+  button:disabled { opacity:.6; }
+  .msg { text-align:center; margin-top:14px; font-weight:700; }
+  .msg.ok { color:#1f7a3d; } .msg.err { color:#c0392b; }
+  .notice { margin-top:30px; font-size:13px; color:var(--muted); }
+  .notice li { font-size:13px; }
+</style>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="/"><svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true"><polygon points="25,7 75,7 99,50 75,93 25,93 1,50" fill="#14181f"/><circle cx="50" cy="50" r="26" fill="#ffffff"/><circle cx="50" cy="50" r="13" fill="#d9481f"/></svg><span class="logo-word">Brenn</span></a></div></header>
+<main class="wrap">
+  <h1>이메일 매거진</h1>
+  <p class="lead">설비를 오래, 덜 고장 나게 쓰는 데 도움이 되는 정보를 가끔 이메일로 보내 드립니다.</p>
+
+  <div class="box">
+    <div class="badges"><span>무료</span><span>수시</span></div>
+    <h2>Brenn 설비 이야기 매거진 신청</h2>
+    <p>새 글이 올라오거나 알려 드릴 만한 내용이 생길 때만 보내 드립니다. 이런 내용을 담습니다.</p>
+    <ul>
+      <li>부품 교체 시기와 점검 요령</li>
+      <li>명판·품번 읽는 법, 같은 부품 찾는 법</li>
+      <li>고장 사례와 비용을 줄이는 관리 방법</li>
+      <li>새로 올라온 설비 정보 글 모음</li>
+    </ul>
+  </div>
+
+  <p>신청은 무료이며, 언제든 해지하실 수 있습니다. 자주 보내지 않으니 메일함이 넘칠 걱정은 하지 않으셔도 됩니다.</p>
+
+  <form id="magForm" novalidate>
+    <label for="email">이메일 <span class="req">*</span></label>
+    <input type="email" id="email" placeholder="name@company.com" required>
+    <div class="row">
+      <div><label for="name">이름</label><input type="text" id="name"></div>
+      <div><label for="company">회사명</label><input type="text" id="company"></div>
+    </div>
+    <div class="consent">
+      수집 항목: 이메일(필수), 이름·회사명(선택) · 이용 목적: 이메일 매거진 발송 · 보유 기간: 구독 해지 시까지
+      <a href="/privacy.html" target="_blank">자세히 보기</a>
+      <label><input type="checkbox" id="c1"> 위 개인정보 수집·이용에 동의합니다. <span class="req">*</span></label>
+      <label><input type="checkbox" id="c2"> 매거진(광고성 정보 포함)을 이메일로 받는 데 동의합니다. <span class="req">*</span></label>
+    </div>
+    <button type="submit" id="btn">지금 신청하기 →</button>
+    <p class="msg" id="msg"></p>
+  </form>
+
+  <div class="notice">
+    <b>안내</b>
+    <ul>
+      <li>해지를 원하시면 받으신 메일에 "해지"라고 답장하시거나 <a href="/#contact">문의하기</a>로 알려 주세요. 바로 명단에서 지웁니다.</li>
+      <li>매거진 내용의 저작권은 Brenn에 있습니다. 허락 없이 복제·배포할 수 없습니다.</li>
+      <li>개인정보 처리에 관한 자세한 내용은 <a href="/privacy.html">개인정보처리방침</a>을 참고해 주세요.</li>
+    </ul>
+  </div>
+</main>
+<footer><div class="wrap">© 2026 Brenn. All rights reserved. · <a href="/privacy.html">개인정보처리방침</a></div></footer>
+<script>
+  const SUPABASE_URL = "https://zcgskadwzvoufmrpdxru.supabase.co";
+  const SUPABASE_KEY = "sb_publishable_4xV_Vy3yMfqMozSrFjJ_fw_OZLYTaSl";
+  const WEB3FORMS_KEY = "2340eb11-d900-48ea-831e-a03117f50b18";
+  const form = document.getElementById("magForm"), btn = document.getElementById("btn"), msg = document.getElementById("msg");
+  const val = id => document.getElementById(id).value.trim();
+  const show = (t, ok) => { msg.textContent = t; msg.className = "msg " + (ok ? "ok" : "err"); };
+  form.addEventListener("submit", async e => {
+    e.preventDefault();
+    const email = val("email"), name = val("name"), company = val("company");
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return show("이메일 주소를 확인해 주세요.", false);
+    if (!document.getElementById("c1").checked || !document.getElementById("c2").checked) return show("두 가지 동의에 체크해 주세요.", false);
+    btn.disabled = true; btn.textContent = "신청하는 중...";
+    try {
+      const row = { name: name || "(매거진 신청)", company: company || null, email, phone: null,
+        message: "[이메일 매거진 신청] 광고성 정보 수신 동의 " + new Date().toISOString().slice(0,10), consent: true };
+      const insert = b => fetch(SUPABASE_URL + "/rest/v1/inquiries", { method: "POST",
+        headers: { "apikey": SUPABASE_KEY, "Content-Type": "application/json", "Prefer": "return=minimal" }, body: JSON.stringify(b) });
+      const db = (async () => { let r = await insert({ ...row, source_post: "newsletter" }); if (!r.ok) r = await insert(row); if (!r.ok) throw new Error(r.status); })();
+      const mail = fetch("https://api.web3forms.com/submit", { method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify({ access_key: WEB3FORMS_KEY, subject: "[Brenn] 매거진 신청 - " + email, from_name: "Brenn 사이트",
+          "이메일": email, "이름": name || "-", "회사명": company || "-", "광고성 정보 수신 동의": "예" }) })
+        .then(r => { if (!r.ok) throw new Error(r.status); });
+      const res = await Promise.allSettled([db, mail]);
+      if (res.every(r => r.status === "rejected")) throw new Error("fail");
+      form.reset(); show("신청되었습니다. 감사합니다!", true);
+    } catch (err) { show("신청에 실패했습니다. 잠시 후 다시 시도해 주세요.", false); }
+    finally { btn.disabled = false; btn.textContent = "지금 신청하기 →"; }
+  });
+</script>
+</body>
+</html>
