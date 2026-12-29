@@ -65,10 +65,15 @@
   .note { color:var(--muted); font-size:13px; margin:22px 0 40px; }
   footer { border-top:1px solid var(--line); padding:24px 0; color:var(--muted); font-size:13px; }
   @media (max-width:560px) { h1 { font-size:25px; } .hours { grid-template-columns:repeat(2,1fr); } .part, .two { grid-template-columns:1fr; } }
+
+  .logo { display:inline-flex !important; align-items:center; gap:8px; font-weight:900 !important; letter-spacing:0 !important; color:#14181f !important; text-decoration:none; }
+  .logo-mark { width:30px; height:30px; flex:none; }
+  .logo .logo-word { color:#14181f; }
 </style>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 </head>
 <body>
-<header><div class="wrap"><a class="logo" href="/">BRENN<span>.</span></a></div></header>
+<header><div class="wrap"><a class="logo" href="/"><svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true"><polygon points="25,7 75,7 99,50 75,93 25,93 1,50" fill="#14181f"/><circle cx="50" cy="50" r="26" fill="#ffffff"/><circle cx="50" cy="50" r="13" fill="#d9481f"/></svg><span class="logo-word">Brenn</span></a></div></header>
 <main class="wrap">
   <section class="hero">
     <div class="tag">REPLACEMENT CALCULATOR</div>
