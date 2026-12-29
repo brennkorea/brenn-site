@@ -57,6 +57,20 @@
   .logo { display:inline-flex !important; align-items:center; gap:8px; font-weight:900 !important; letter-spacing:0 !important; color:#14181f !important; text-decoration:none; }
   .logo-mark { width:30px; height:30px; flex:none; }
   .logo .logo-word { color:#14181f; }
+  .crumb { font-size:13px; color:var(--muted); margin-bottom:10px; }
+  .crumb { display:block !important; }
+  .crumb a { color:var(--muted); text-decoration:none; margin:0 2px 0 0 !important; font-size:13px !important; }
+  .crumb a:hover { color:var(--ink); text-decoration:underline; }
+  .crumb .cat { color:var(--accent); font-weight:700; }
+  .more { margin-top:40px; border-top:1px solid var(--line); padding-top:26px; }
+  .more h2 { font-size:18px; margin:0 0 12px; }
+  .more ul { list-style:none; margin:0; padding:0; }
+  .more li { border-bottom:1px solid var(--line); }
+  .more li a { display:block; padding:12px 2px; color:var(--ink); text-decoration:none; font-size:15px; }
+  .more li a:hover b { color:var(--accent); }
+  .more li a b { display:block; font-size:15px; }
+  .more li a span { display:block; font-size:13px; color:var(--muted); margin-top:2px; }
+  .more .back { display:inline-block; margin-top:18px; font-weight:700; color:var(--accent); text-decoration:none; }
 </style>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 </head>
@@ -66,15 +80,16 @@
   <div class="wrap">
     <a class="logo" href="/"><svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true"><polygon points="25,7 75,7 99,50 75,93 25,93 1,50" fill="#14181f"/><circle cx="50" cy="50" r="26" fill="#ffffff"/><circle cx="50" cy="50" r="13" fill="#d9481f"/></svg><span class="logo-word">Brenn</span></a>
     <nav>
-      <a href="/#services">하는 일</a>
-      <a href="/#posts">설비 정보</a>
+      <a href="/#parts">부품 정보</a>
+      <a href="/#maint">유지보수 정보</a>
+      <a href="/magazine.html">매거진</a>
       <a href="/?from=shaft-seal#contact">문의하기</a>
     </nav>
   </div>
 </header>
 
 <article>
-  <div class="tag">설비 유지보수 정보</div>
+  <nav class="crumb" aria-label="현재 위치"><a href="/">홈</a> › <a class="cat" href="/#maint">설비 유지보수 정보</a></nav>
   <h1>샤프트 실(카본 실)은 무엇이고<br>왜 실 스팀이 필요할까?</h1>
   <p class="summary">증기를 압축하는 압축기나 블로워에는 회전축(샤프트)이 케이싱 밖으로 나오는 부분이 있습니다. 이 틈으로 증기가 새지 않게 막는 부품이 샤프트 실입니다. 작은 부품이지만, 관리가 안 되면 설비가 멈출 수도 있습니다.</p>
   <figure class="illust">
@@ -204,6 +219,15 @@
     <a href="/?from=shaft-seal#contact">문의하기</a>
   </div>
   <p style="text-align:center;font-size:14px;color:#5b6473;margin-top:14px">이런 설비 정보를 메일로 받아 보시려면 <a href="/magazine.html" style="color:#d9481f;font-weight:700">이메일 매거진 신청 →</a></p>
+  <section class="more">
+    <h2>함께 보면 좋은 글</h2>
+    <ul>
+      <li><a href="/carbon-seal.html"><b>카본 실은 왜 가장 자주 교체하는 부품일까?</b><span>샤프트 실 안의 카본 링 교체 이야기</span></a></li>
+      <li><a href="/steam-trap.html"><b>스팀 트랩 점검법, 새는지 막혔는지 알아보기</b><span>실 드레인에 달린 스팀 트랩 점검</span></a></li>
+      <li><a href="/o-ring.html"><b>오링(O-ring), 작지만 설비를 멈추게 하는 부품</b><span>하우징을 막는 오링</span></a></li>
+    </ul>
+    <a class="back" href="/#maint">← 설비 유지보수 정보 목록으로</a> &nbsp; <a class="back" href="/#posts">전체 글 보기</a>
+  </section>
 </article>
 
 <footer>

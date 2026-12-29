@@ -65,6 +65,20 @@
   .logo { display:inline-flex !important; align-items:center; gap:8px; font-weight:900 !important; letter-spacing:0 !important; color:#14181f !important; text-decoration:none; }
   .logo-mark { width:30px; height:30px; flex:none; }
   .logo .logo-word { color:#14181f; }
+  .crumb { font-size:13px; color:var(--muted); margin-bottom:10px; }
+  .crumb { display:block !important; }
+  .crumb a { color:var(--muted); text-decoration:none; margin:0 2px 0 0 !important; font-size:13px !important; }
+  .crumb a:hover { color:var(--ink); text-decoration:underline; }
+  .crumb .cat { color:var(--accent); font-weight:700; }
+  .more { margin-top:40px; border-top:1px solid var(--line); padding-top:26px; }
+  .more h2 { font-size:18px; margin:0 0 12px; }
+  .more ul { list-style:none; margin:0; padding:0; }
+  .more li { border-bottom:1px solid var(--line); }
+  .more li a { display:block; padding:12px 2px; color:var(--ink); text-decoration:none; font-size:15px; }
+  .more li a:hover b { color:var(--accent); }
+  .more li a b { display:block; font-size:15px; }
+  .more li a span { display:block; font-size:13px; color:var(--muted); margin-top:2px; }
+  .more .back { display:inline-block; margin-top:18px; font-weight:700; color:var(--accent); text-decoration:none; }
 </style>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 </head>
@@ -74,15 +88,16 @@
   <div class="wrap">
     <a class="logo" href="/"><svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true"><polygon points="25,7 75,7 99,50 75,93 25,93 1,50" fill="#14181f"/><circle cx="50" cy="50" r="26" fill="#ffffff"/><circle cx="50" cy="50" r="13" fill="#d9481f"/></svg><span class="logo-word">Brenn</span></a>
     <nav>
-      <a href="/#services">하는 일</a>
-      <a href="/#posts">설비 정보</a>
+      <a href="/#parts">부품 정보</a>
+      <a href="/#maint">유지보수 정보</a>
+      <a href="/magazine.html">매거진</a>
       <a href="/?from=monthly-checklist#contact">문의하기</a>
     </nav>
   </div>
 </header>
 
 <article>
-  <div class="tag">설비 유지보수 정보</div>
+  <nav class="crumb" aria-label="현재 위치"><a href="/">홈</a> › <a class="cat" href="/#maint">설비 유지보수 정보</a></nav>
   <h1>공장 설비 월간 점검<br>체크리스트</h1>
   <p class="summary">설비 고장은 갑자기 오는 것 같지만, 대부분 몇 주 전부터 소리, 진동, 온도, 누설로 신호를 보냅니다. 한 달에 한 번, 아래 항목만 꾸준히 확인해도 큰 고장을 상당 부분 미리 막을 수 있습니다.</p>
   <figure class="photo">
@@ -160,6 +175,15 @@
     <a href="/?from=monthly-checklist#contact">문의하기</a>
   </div>
   <p style="text-align:center;font-size:14px;color:#5b6473;margin-top:14px">이런 설비 정보를 메일로 받아 보시려면 <a href="/magazine.html" style="color:#d9481f;font-weight:700">이메일 매거진 신청 →</a></p>
+  <section class="more">
+    <h2>함께 보면 좋은 글</h2>
+    <ul>
+      <li><a href="/steam-trap.html"><b>스팀 트랩 점검법, 새는지 막혔는지 알아보기</b><span>체크리스트의 트랩 점검 자세히</span></a></li>
+      <li><a href="/coupling.html"><b>커플링 점검과 교체, 축 정렬부터 디스크 팩까지</b><span>진동이 오를 때 확인할 커플링</span></a></li>
+      <li><a href="/check.html"><b>우리 공장 설비 관리 자가진단 (3분)</b><span>3분 자가진단으로 빈 곳 찾기</span></a></li>
+    </ul>
+    <a class="back" href="/#maint">← 설비 유지보수 정보 목록으로</a> &nbsp; <a class="back" href="/#posts">전체 글 보기</a>
+  </section>
 </article>
 
 <footer>

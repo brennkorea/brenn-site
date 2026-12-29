@@ -58,6 +58,20 @@
   .logo { display:inline-flex !important; align-items:center; gap:8px; font-weight:900 !important; letter-spacing:0 !important; color:#14181f !important; text-decoration:none; }
   .logo-mark { width:30px; height:30px; flex:none; }
   .logo .logo-word { color:#14181f; }
+  .crumb { font-size:13px; color:var(--muted); margin-bottom:10px; }
+  .crumb { display:block !important; }
+  .crumb a { color:var(--muted); text-decoration:none; margin:0 2px 0 0 !important; font-size:13px !important; }
+  .crumb a:hover { color:var(--ink); text-decoration:underline; }
+  .crumb .cat { color:var(--accent); font-weight:700; }
+  .more { margin-top:40px; border-top:1px solid var(--line); padding-top:26px; }
+  .more h2 { font-size:18px; margin:0 0 12px; }
+  .more ul { list-style:none; margin:0; padding:0; }
+  .more li { border-bottom:1px solid var(--line); }
+  .more li a { display:block; padding:12px 2px; color:var(--ink); text-decoration:none; font-size:15px; }
+  .more li a:hover b { color:var(--accent); }
+  .more li a b { display:block; font-size:15px; }
+  .more li a span { display:block; font-size:13px; color:var(--muted); margin-top:2px; }
+  .more .back { display:inline-block; margin-top:18px; font-weight:700; color:var(--accent); text-decoration:none; }
 </style>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 </head>
@@ -67,15 +81,16 @@
   <div class="wrap">
     <a class="logo" href="/"><svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true"><polygon points="25,7 75,7 99,50 75,93 25,93 1,50" fill="#14181f"/><circle cx="50" cy="50" r="26" fill="#ffffff"/><circle cx="50" cy="50" r="13" fill="#d9481f"/></svg><span class="logo-word">Brenn</span></a>
     <nav>
-      <a href="/#services">하는 일</a>
-      <a href="/#posts">설비 정보</a>
+      <a href="/#parts">부품 정보</a>
+      <a href="/#maint">유지보수 정보</a>
+      <a href="/magazine.html">매거진</a>
       <a href="/?from=coupling#contact">문의하기</a>
     </nav>
   </div>
 </header>
 
 <article>
-  <div class="tag">설비 유지보수 정보</div>
+  <nav class="crumb" aria-label="현재 위치"><a href="/">홈</a> › <a class="cat" href="/#maint">설비 유지보수 정보</a></nav>
   <h1>커플링 점검과 교체,<br>축 정렬부터 디스크 팩까지</h1>
   <p class="summary">모터와 팬, 압축기, 펌프 사이에는 두 축을 이어 주는 커플링이 있습니다. 정비 계획표를 보면 커플링 항목은 보통 세 가지입니다. <strong>축 정렬 확인</strong>, <strong>디스크 팩과 볼트 교체</strong>, <strong>커플링 전체 교체</strong>입니다. 각각 무엇을 왜 하는지 정리했습니다.</p>
   <figure class="illust">
@@ -182,6 +197,15 @@
     <a href="/?from=coupling#contact">문의하기</a>
   </div>
   <p style="text-align:center;font-size:14px;color:#5b6473;margin-top:14px">이런 설비 정보를 메일로 받아 보시려면 <a href="/magazine.html" style="color:#d9481f;font-weight:700">이메일 매거진 신청 →</a></p>
+  <section class="more">
+    <h2>함께 보면 좋은 글</h2>
+    <ul>
+      <li><a href="/bearing-number.html"><b>베어링 번호 읽는 법, 6205-ZZ/C3는 무슨 뜻일까?</b><span>어긋남이 망가뜨리는 베어링, 번호 읽는 법</span></a></li>
+      <li><a href="/inverter-igv-dol.html"><b>팬·블로워 용량 제어, 인버터와 IGV + DOL은 뭐가 다를까?</b><span>커플링 앞단의 모터 속도 제어</span></a></li>
+      <li><a href="/monthly-checklist.html"><b>공장 설비 월간 점검 체크리스트</b><span>진동으로 커플링 이상 미리 잡기</span></a></li>
+    </ul>
+    <a class="back" href="/#maint">← 설비 유지보수 정보 목록으로</a> &nbsp; <a class="back" href="/#posts">전체 글 보기</a>
+  </section>
 </article>
 
 <footer>
